@@ -9,6 +9,7 @@ import dev.kikugie.elytratrims.recipe.cauldron.ETCauldronInteraction
 import dev.kikugie.elytratrims.recipe.cauldron.REMOVE_COLOR
 import dev.kikugie.elytratrims.recipe.cauldron.REMOVE_GLOW
 import dev.kikugie.elytratrims.recipe.cauldron.REMOVE_PATTERNS
+import dev.kikugie.elytratrims.recipe.cauldron.REMOVE_PRIDE
 import dev.kikugie.elytratrims.render.ElytraRenderLayers
 import dev.kikugie.elytratrims.render.impl.*
 
@@ -35,6 +36,7 @@ object ETEntrypointImpl {
     @JvmStatic fun clientEP() {
         registerDecorator(ETGatewayRenderer)
         registerDecorator(ETColorRenderer)
+        registerDecorator(ETPrideRenderer)
         registerDecorator(ETBadAppleRenderer)
         registerDecorator(ETPatternsRenderer)
         registerDecorator(ETTrimsRenderer)
@@ -47,6 +49,7 @@ object ETEntrypointImpl {
         registerCauldronInteraction(elytratrims("remove_dye"), REMOVE_COLOR)
         registerCauldronInteraction(elytratrims("remove_glow"), REMOVE_GLOW)
         registerCauldronInteraction(elytratrims("remove_pattern"), REMOVE_PATTERNS)
+        registerCauldronInteraction(elytratrims("remove_pride"), REMOVE_PRIDE)
         // registerCauldronInteraction(elytratrims("remove_touhou"), REMOVE_TOUHOU)
     }
 

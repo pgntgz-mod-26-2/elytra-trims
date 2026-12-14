@@ -3,6 +3,7 @@ flag.item.elytratrims:
   glow: §bGlowing
   gateway: §dCosmic
   animation: §cAn apple a day keeps the doctor away
+  pride: §cP§6r§ei§ad§be §dFlag
 trim_pattern:
   alexscaves:
     polarity: Polarity Armor Trim (Alex's Caves)

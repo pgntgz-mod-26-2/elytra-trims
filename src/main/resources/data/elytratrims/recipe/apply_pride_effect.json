@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:smithing_transform",
+  "base": "#elytratrims:decoratable",
+  "addition": "minecraft:amethyst_shard",
+  "result": {"id": "minecraft:elytra"}
+}

@@ -43,6 +43,7 @@ abstract class ETSmithingRecipe(delegate: SmithingRecipe) : SmithingTransformRec
                 "elytratrims:apply_animation_effect" -> entry replace FlagRecipe(recipe, true, ETItemFlag.BAD_APPLE)
                 "elytratrims:apply_gateway_effect" -> entry replace FlagRecipe(recipe, true, ETItemFlag.GATEWAY)
                 "elytratrims:apply_glow_effect" -> entry replace FlagRecipe(recipe, true, ETItemFlag.GLOW)
+                "elytratrims:apply_pride_effect" -> entry replace FlagRecipe(recipe, true, ETItemFlag.PRIDE)
                 else -> entry
             }
 

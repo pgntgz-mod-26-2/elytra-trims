@@ -10,6 +10,7 @@ public record ETItemFlag(net.minecraft.resources.Identifier key) {
 	public static final ETItemFlag BANNER = new ETItemFlag(elytratrims("banner"));
 	public static final ETItemFlag GATEWAY = new ETItemFlag(elytratrims("gateway"));
 	public static final ETItemFlag BAD_APPLE = new ETItemFlag(elytratrims("animation"));
+	public static final ETItemFlag PRIDE = new ETItemFlag(elytratrims("pride"));
 
 	/**
 	 * Enables debug rendering in the smithing table menu.

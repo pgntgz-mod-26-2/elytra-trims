@@ -21,5 +21,6 @@ class ItemFlagTooltipProvider(val flag: ETItemFlag) : TooltipProvider {
         @JvmField val GLOW = ItemFlagTooltipProvider(ETItemFlag.GLOW)
         @JvmField val COSMIC = ItemFlagTooltipProvider(ETItemFlag.GATEWAY)
         @JvmField val BAD_APPLE = ItemFlagTooltipProvider(ETItemFlag.BAD_APPLE)
+        @JvmField val PRIDE = ItemFlagTooltipProvider(ETItemFlag.PRIDE)
     }
 }

@@ -19,6 +19,10 @@ import dev.kikugie.elytratrims.runIf
     runIf(!stack.patterns()?.layers.isNullOrEmpty()) { stack.patterns.clear() }
 }
 
+@JvmField val REMOVE_PRIDE = ETCauldronInteraction { _, _, stack ->
+    runIf(ETItemFlag.PRIDE[stack]) { ETItemFlag.PRIDE[stack] = false }
+}
+
 @Deprecated("No longer removable")
 @JvmField val REMOVE_TOUHOU = ETCauldronInteraction { _, _, stack ->
     runIf(ETItemFlag.BAD_APPLE[stack]) { ETItemFlag.BAD_APPLE[stack] = false }

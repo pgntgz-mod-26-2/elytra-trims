@@ -41,7 +41,7 @@ object ETAtlasGenerator : ETResourceProvider {
         }
 
         to[atlas(vanilla("armor_trims"))] = jsonSupplier(SpriteSources.FILE_CODEC) {
-            listOf(SingleFile(elytratrims("feature/bad_apple")))
+            listOf(SingleFile(elytratrims("feature/bad_apple")), SingleFile(elytratrims("feature/pride")))
         }
 
         to[atlas(vanilla("items"))] = jsonSupplier(SpriteSources.FILE_CODEC) {
